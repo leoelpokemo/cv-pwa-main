@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV | Leonardo Gael Bobadilla Herrera</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+      <img src="icons/WhatsApp Image 2026-02-02 at 6.54.42 PM.jpeg" alt="Foto" class="avatar">
+      <h1>Leonardo Gael Bobadilla Herrera</h1>
+      <p>Desarrollador Full Stack Junior</p>
+    </header>
+
+    <section class="card">
+      <h2>👨‍💻 Perfil</h2>
+      <p>
+        Desarrollador apasionado por crear aplicaciones modernas,
+        eficientes y con excelente experiencia de usuario.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>🛠️ Habilidades</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Flutter</span>
+        <span>GeneXus</span>
+        <span>Ruby</span>
+        <span>React</span>
+        <span>Dart</span>
+        <span>Unity</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>📂 Experiencia</h2>
+      <ul>
+        <li>Desarrollo de APIs REST</li>
+        <li>Aplicaciones web y PWA</li>
+        <li>Apps móviles con Flutter</li>
+        <li>Desarrollo de Páginas Web</li>
+        <li>Desarrollo de Videojuegos con Unity</li>
+        <li>Manejo y administración de bases de datos</li>
+
+        
+      </ul>
+    </section>
+
+<section class="card">
+  <h2>📞 Contacto</h2>
+
+  <p>
+    📧 
+    <a href="mailto:leoelpokemo@gmail.com" class="contact-link">
+      leoelpokemo@gmail.com
+    </a>
+  </p>
+
+  <p>
+    💼 
+    <a 
+      href="https://www.linkedin.com/in/leonardo-bobadilla-233a7230b/"
+      class="contact-link"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      linkedin.com/in/leonardo-bobadilla
+    </a>
+  </p>
+</section>
+<section class="card">
+  <h2>☕ Apoyar mi trabajo</h2>
+  <p>Si te gusta mi trabajo puedes apoyarme con una donación.</p>
+
+  <button id="donate-btn">
+    Donar con tarjeta
+  </button>
+</section>
+
+
+    <footer>
+      <p>📱 PWA instalable</p>
+    </footer>
+  </div>
+
+  
+ <!-- Botón flotante -->
+  <button id="chatbot-btn">💬</button>
+
+  <!-- Ventana del chatbot -->
+  <div id="chatbot" class="chatbot hidden">
+    <div class="chatbot-header">
+      <span>🤖 Chat CV</span>
+      <button id="close-chat">✖</button>
+    </div>
+
+    <div id="chatbot-messages" class="chatbot-messages">
+      <div class="bot-msg">Hola 👋 soy el asistente de Leonardo. ¿Qué quieres saber?</div>
+    </div>
+
+    <div class="chatbot-input">
+      <input id="user-input" type="text" placeholder="Escribe algo..." />
+      <button id="send-btn">Enviar</button>
+    </div>
+  </div>
+
+  <!-- Script al final -->
+  <script src="app.js"></script>
+</body>
+</html>
